@@ -244,6 +244,6 @@ string formatPlaneHudText(sf::Vector2f center, sf::Vector2f cursor)
     ostringstream out;
     out << "Mandelbrot Set\n"
         << "Center: (" << center.x << "," << center.y << ")\n"
-        << "Cursor: (" << cursor.x << "," << cursor.y << ")\n"
+        << "Cursor: (" << cursor.x << "," << cursor.y << ")\n";
     return out.str();
 }
