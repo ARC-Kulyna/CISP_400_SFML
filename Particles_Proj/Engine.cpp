@@ -60,7 +60,7 @@ void Engine::update(float dtAsSeconds)
 {
     for (auto it = m_particles.begin(); it != m_particles.end(); )
     {
-        if (it->getTTL() > 0.0f)
+        if (it->getTTL() > 0.0)
         {
             it->update(dtAsSeconds);
             it++;
