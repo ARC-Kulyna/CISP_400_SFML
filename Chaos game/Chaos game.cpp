@@ -26,7 +26,7 @@ int main()
 	Font font;
 	if (!font.loadFromFile("Arial.ttf"))
 	{
-		if (!font.loadFromFile("/usr/share/fonts/truetype/dejavu/Arial.ttf"))
+		if (!font.loadFromFile("Arial.ttf"))
 		{
 			cout << "Error" << endl;
 		}
